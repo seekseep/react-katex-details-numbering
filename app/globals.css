@@ -1,0 +1,83 @@
+:root {
+  color-scheme: light;
+  --fg: #1f2937;
+  --muted: #6b7280;
+  --bg: #ffffff;
+  --accent: #1f6f4a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN',
+    'Yu Gothic UI', 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.7;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+a {
+  color: var(--accent);
+}
+
+h1 {
+  font-size: 1.75rem;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.4rem;
+  margin: 0 0 1.5rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin: 2.4rem 0 1rem;
+}
+
+details {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  margin: 1rem 0;
+  background: #f9fafb;
+}
+
+details > summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.25rem 0;
+}
+
+details[open] {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.callout {
+  margin: 1rem 0 2rem;
+  padding: 0.9rem 1rem;
+  border-left: 4px solid var(--accent);
+  background: #f3faf7;
+  font-size: 0.95rem;
+}
+
+.markdown {
+  font-size: 1rem;
+}
